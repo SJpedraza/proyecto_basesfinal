@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Login</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="header">
+  <img src="img/logo.png">
+  <h2>SISTEMA DE PRÉSTAMOS</h2>
+  <span>Bienestar Institucional</span>
+</div>
+
+<div class="container">
+  <div class="login-title">
+    <h2>INICIAR SESIÓN</h2>
+    <p>Para solicitar cualquier recurso, primero debes iniciar sesión.</p>
+  </div>
+
+  <div class="form">
+    <label>Email:</label>
+    <input type="email" id="login-email">
+
+    <label>Contraseña:</label>
+    <input type="password" id="login-password">
+
+    <div id="login-msg"></div>
+
+    <button class="btn" onclick="login()">Iniciar sesión</button>
+
+    <div class="links">
+      <span>¿No tienes cuenta?
+        <span class="orange" onclick="window.location.href='register.html'">Regístrate</span>
+      </span>
+      <span class="orange" onclick="guest()">Continuar como invitado</span>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

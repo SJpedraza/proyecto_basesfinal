@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Register</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="header">
+  <img src="img/logo.png">
+  <h2>LOAN SYSTEM</h2>
+  <span>Bienestar Institucional</span>
+</div>
+
+<div class="container">
+
+  <div class="login-title">
+    <h2>Registrar</h2>
+    <p>Crear una cuenta para solicitar</p>
+  </div>
+
+  <div class="form">
+
+    <label>Nombre completo:</label>
+    <input type="text" id="name">
+
+    <label>Código institucional:</label>
+    <input type="text" id="code">
+
+    <label>Email:</label>
+    <input type="email" id="email">
+
+    <label>Contraseña:</label>
+    <input type="password" id="password">
+
+    <label>Confirmar contraseña:</label>
+    <input type="password" id="confirm">
+
+    <div id="register-msg"></div>
+
+    <button class="btn" onclick="register()">Register</button>
+
+    <div class="links">
+      <span>¿Ya tienes una cuenta?
+        <span class="orange" onclick="goLogin()">Log in</span>
+      </span>
+    </div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Disponibilidad</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="header">
+  <img src="img/logo.png">
+  <h2>SISTEMA DE PRÉSTAMOS</h2>
+  <span>Bienestar Institucional</span>
+</div>
+
+<div class="container" style="width:90%;max-width:900px">
+
+  <div class="login-title">
+    <h2>RESOURCE AVAILABILITY</h2>
+    <p>Disponibilidad de recursos, por favor inicie sesión para solicitarlos.</p>
+  </div>
+
+
+  <div class="form">
+    <label>Filter by type:</label>
+    <select id="filter" onchange="renderCards()">
+      <option value="all">Todos</option>
+      <option value="sports">Deportes</option>
+      <option value="games">Juegos de mesa</option>
+    </select>
+  </div>
+
+
+  <div id="cards-container" class="availability-cards">
+    <p style="text-align:center">Cargando recursos...</p>
+  </div>
+
+
+  <div style="text-align:center; margin-top:20px;">
+    <button class="btn secondary" onclick="goHome()">Volver al inicio</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+<script>
+  loadResources();
+</script>
+</body>
+</html>

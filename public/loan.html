@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Loan</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="header">
+  <img src="img/logo.png">
+  <h2>SISTEMA DE PRÉSTAMOS</h2>
+  <span>Bienestar Institucional</span>
+</div>
+
+<div class="container">
+
+  <div class="login-title">
+    <h2>SOLICITAR PRÉSTAMO</h2>
+  </div>
+
+  <div class="form">
+
+    <label>Recurso seleccionado:</label>
+    <input type="text" id="selected-resource" readonly style="background:#eee">
+
+
+    <input type="hidden" id="resource-id">
+
+    <label>Fecha de devolución:</label>
+    <input type="date" id="return-date">
+
+    <div id="loan-msg"></div>
+
+    <button class="btn" onclick="submitLoan()">Solicitar préstamo</button>
+
+    <div style="margin-top:10px; text-align:center">
+      <span class="orange" onclick="window.location.href='availability.html'">← Volver a recursos</span>
+    </div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+<script>
+
+  if(sessionStorage.getItem("logged") !== "true"){
+    window.location.href = "login.html";
+  }
+
+
+  const resourceName = sessionStorage.getItem("selectedResourceName");
+  const resourceId   = sessionStorage.getItem("selectedResourceId");
+
+  if(resourceName) {
+    document.getElementById("selected-resource").value = resourceName;
+  } else {
+    document.getElementById("selected-resource").value = "Ninguno seleccionado";
+  }
+
+  if(resourceId) {
+    document.getElementById("resource-id").value = resourceId;
+  }
+
+
+  const today = new Date().toISOString().split("T")[0];
+  document.getElementById("return-date").min = today;
+  document.getElementById("return-date").value = today;
+</script>
+
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Horarios</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="header">
+  <img src="img/logo.png">
+  <h2>SISTEMA DE PRÉSTAMO</h2>
+  <span>Bienestar Institucional</span>
+</div>
+
+<div class="container" style="width:90%;max-width:900px">
+
+  <div class="login-title">
+    <h2>HORARIOS DE DISPONIBILIDAD</h2>
+    <p>Revisar horarios disponibles antes de solicitar</p>
+  </div>
+
+  <div id="schedule-container" class="schedule-cards">
+    <p style="text-align:center">Cargando horarios...</p>
+  </div>
+
+  <div style="text-align:center; margin:20px;">
+    <button class="btn secondary" onclick="goHome()">Volver al inicio</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+<script>
+  loadSchedules();
+</script>
+</body>
+</html>
